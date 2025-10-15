@@ -1,0 +1,9 @@
+### Problem Statement
+
+In today’s competitive and fast-paced smartphone market, consumers are confronted with an overwhelming number of options across different brands, models, and specifications. The abundance of choices often leads to decision fatigue, making it difficult for users to identify the best phone that meets their specific needs and budget. Although e-commerce platforms like Jumia provide extensive product listings, their recommendation mechanisms are largely limited to basic sorting and filtering, offering little personalization or intelligent guidance.
+
+Compounding this challenge is the unstructured and inconsistent nature of online product data. Key information such as prices, specifications, and customer reviews is often dispersed across multiple web pages, presented in non-standard formats, and difficult to analyze effectively. Without automated methods to extract and organize this information, both consumers and retailers are deprived of meaningful insights into market trends and consumer preferences.
+
+Moreover, existing recommendation systems on most platforms fail to incorporate real-time data, product performance metrics, and sentiment patterns from user reviews. This limits their ability to provide accurate, personalized suggestions aligned with user priorities — such as camera quality, battery performance, or price sensitivity.
+
+Therefore, this project seeks to develop a Phone Recommendation System that leverages web scraping, data preprocessing, and machine learning to deliver intelligent, data-driven, and personalized smartphone recommendations. By bridging the gap between raw e-commerce data and informed decision-making, the system aims to empower consumers with objective insights and support retailers in optimizing their marketing and product placement strategies.
